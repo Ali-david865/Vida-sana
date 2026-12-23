@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360" width="420" height="360">
+  <!-- Fondo decorativo -->
+  <circle cx="210" cy="180" r="160" fill="#ffffff" opacity="0.15"/>
+  <circle cx="210" cy="180" r="120" fill="#ffffff" opacity="0.12"/>
+
+  <!-- Persona haciendo ejercicio -->
+  <circle cx="210" cy="95" r="28" fill="#ffffff"/>
+  <path d="M210 125 q-30 10 -34 55 l-8 60 q-2 14 12 14 l10-58 8 58 q1 14 14 12 l14-4 q-8-40 -10-72 q8-30 22-40z" fill="#ffffff"/>
+  <!-- Brazos con mancuernas -->
+  <path d="M176 150 q-28 6 -40 34" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M244 148 q26 4 40 30" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <rect x="118" y="172" width="30" height="12" rx="6" fill="#c8f5dd"/>
+  <rect x="272" y="168" width="30" height="12" rx="6" fill="#c8f5dd"/>
+
+  <!-- Hoja / naturaleza -->
+  <path d="M70 300 q-6-36 22-52 q30 24 8 54 q-16 12-30-2z" fill="#c8f5dd"/>
+  <path d="M80 292 q8-20 22-32" stroke="#1f7a50" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Corazón con latido -->
+  <path d="M340 292 c-14-12-24-20-24-30 a12 12 0 0 1 24-2 a12 12 0 0 1 24 2 c0 10-10 18-24 30z" fill="#ffffff"/>
+  <polyline points="322,266 330,266 334,258 340,274 345,266 358,266" stroke="#1a7f8e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Gotas de agua -->
+  <path d="M105 130 q10 14 0 22 q-10-8 0-22z" fill="#ffffff" opacity="0.9"/>
+  <path d="M315 120 q10 14 0 22 q-10-8 0-22z" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Manzana -->
+  <circle cx="120" cy="70" r="16" fill="#c8f5dd"/>
+  <path d="M120 54 q2-8 8-10" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
